@@ -1,7 +1,7 @@
 import SwiftUI
 
 nonisolated enum AppProject {
-    private static let repository = "AritxOnly/MeloX-Overtone"
+    private static let repository = "RichardLiuda/MeloX-Overtone"
     static let repositoryURL = URL(string: "https://github.com/\(repository)")!
     static let releasesAPI = URL(string: "https://api.github.com/repos/\(repository)/releases?per_page=100")!
     static let upstreamURL = URL(string: "https://github.com/youshen2/MeloX")!

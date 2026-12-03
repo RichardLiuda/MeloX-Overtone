@@ -2,9 +2,9 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
-**弦外**（英文名 Overtone，项目名 `MeloX-Overtone`）是基于 [MeloX](https://github.com/youshen2/MeloX) 独立维护的衍生版。
+**弦外**（英文名 Overtone，项目名 `MeloX-Overtone`）是基于 [MeloX](https://github.com/youshen2/MeloX) 独立维护的衍生版，目前由 RichardLiuda 在本仓库（[RichardLiuda/MeloX-Overtone](https://github.com/RichardLiuda/MeloX-Overtone)）发布，原始衍生版见 [AritxOnly/MeloX-Overtone](https://github.com/AritxOnly/MeloX-Overtone)。
 
-[弦外发布页](https://github.com/AritxOnly/MeloX-Overtone/releases) · [GPLv3](LICENSE) · [上游官网](https://melox.luoxe.cn/) · [上游交流群](https://t.me/melox_official)
+[弦外发布页](https://github.com/RichardLiuda/MeloX-Overtone/releases) · [GPLv3](LICENSE) · [上游官网](https://melox.luoxe.cn/) · [上游交流群](https://t.me/melox_official)
 
 <p align="center">
   面向 iPhone、iPad、Mac 与 Apple Watch，使用原生 SwiftUI 构建的第三方网易云音乐播放器
@@ -32,7 +32,7 @@
 
 弦外使用为 Mac 原生设计的侧边栏、多栏内容区与常驻底部播放器，在更大的横向空间中同时呈现浏览、歌词和播放队列。沉浸式播放器支持封面、逐字歌词、播放控制与音量调节，并可在歌词和队列侧栏间切换；也可以留在首页直接并排查看同步歌词。
 
-桌面端还提供自动续播队列、适配宽屏的歌单详情，以及消息、音乐云盘、下载与设置入口。弦外构建见[本项目发布页](https://github.com/AritxOnly/MeloX-Overtone/releases)。
+桌面端还提供自动续播队列、适配宽屏的歌单详情，以及消息、音乐云盘、下载与设置入口。弦外构建见[本项目发布页](https://github.com/RichardLiuda/MeloX-Overtone/releases)。
 
 <p align="center">
   <img src="https://melox.luoxe.cn/mac/home.png" alt="MeloX Desktop 首页" width="48%">
@@ -334,7 +334,7 @@ MeloX 使用固定 32 秒窗口、FP16 计算精度的 Core ML ML Program；模�
 1. 克隆仓库：
 
    ```bash
-   git clone https://github.com/AritxOnly/MeloX-Overtone.git
+   git clone https://github.com/RichardLiuda/MeloX-Overtone.git
    cd MeloX-Overtone
    ```
 

@@ -20,6 +20,8 @@
 
 ### 简体中文
 
+- 本版本由 RichardLiuda 维护的衍生分支发布，更新检查与「关于」页指向新仓库
+- 同步上游 MeloX 与弦外的全部桌面端改动，并跟随桌面端独立版本号
 - 增加了音乐库侧栏的「本地音乐」，可批量导入音频离线播放，也可扫描文件夹及其子目录，在原位置播放歌曲。再次扫描可更新曲库
 - 增加了本地歌词，可读取音频内嵌歌词或手动指定歌词文件，扫描的歌曲还会自动匹配同目录的同名歌词。LRC 随播放逐行高亮，TTML 支持逐词同步，TXT 可滚动阅读
 - 增加了自定义歌词源，支持通过 HTTPS 地址模板获取 LRC、TTML 或 JSON 歌词，并在歌词设置中切换来源
@@ -38,6 +40,8 @@
 
 ### English
 
+- This build is published from RichardLiuda’s fork, and update checks and the About page now point to the new repository
+- Synced every desktop change from MeloX and Overtone, with the desktop app keeping its own version number
 - Added Local Music to the library sidebar. Import audio files for offline playback or scan a folder and its subfolders to play tracks in place. Rescan to update the library
 - Added local lyrics. Scanned tracks can use a matching lyrics file, and any local track can use embedded lyrics or a file you choose. LRC highlights by line, TTML supports word timing, and plain-text lyrics can be scrolled
 - Added custom lyrics sources that fetch LRC, TTML, or JSON lyrics using HTTPS URL templates. Switch sources in Lyrics settings

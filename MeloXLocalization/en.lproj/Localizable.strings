@@ -538,7 +538,7 @@
 "ui.about.shareholders.section" = "Shareholders";
 "ui.about.community.section" = "Project & Community";
 "ui.about.website" = "MeloX Upstream Website";
-"ui.about.fork_credits" = "AritxOnly maintains Overtone (弦外), a fork of Luoxi Collective’s MeloX.";
+"ui.about.fork_credits" = "RichardLiuda maintains this fork of AritxOnly’s Overtone (弦外), based on Luoxi Collective’s MeloX.";
 "ui.about.github" = "Project repository · MeloX-Overtone";
 "ui.about.upstream" = "Upstream project · MeloX";
 "ui.about.telegram" = "MeloX Upstream Telegram Group";

@@ -538,7 +538,7 @@
 "ui.about.shareholders.section" = "股东";
 "ui.about.community.section" = "项目与社区";
 "ui.about.website" = "上游 MeloX 官网";
-"ui.about.fork_credits" = "弦外（Overtone）由 AritxOnly 维护，是洛汐聚合体 MeloX 播放器的衍生版。";
+"ui.about.fork_credits" = "本版本由 RichardLiuda 维护，衍生自 AritxOnly 的弦外（Overtone），基于洛汐聚合体 MeloX 播放器。";
 "ui.about.github" = "项目仓库 · MeloX-Overtone";
 "ui.about.upstream" = "原项目 · MeloX";
 "ui.about.telegram" = "上游 MeloX 交流群";

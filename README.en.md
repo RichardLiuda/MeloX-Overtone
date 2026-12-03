@@ -2,9 +2,9 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
-**Overtone** (弦外) is an independently maintained fork of [MeloX](https://github.com/youshen2/MeloX).
+**Overtone** (弦外) is an independently maintained fork of [MeloX](https://github.com/youshen2/MeloX). It is currently published by RichardLiuda from [RichardLiuda/MeloX-Overtone](https://github.com/RichardLiuda/MeloX-Overtone); the original fork lives at [AritxOnly/MeloX-Overtone](https://github.com/AritxOnly/MeloX-Overtone).
 
-[Releases](https://github.com/AritxOnly/MeloX-Overtone/releases) · [GPLv3](LICENSE) · [Upstream website](https://melox.luoxe.cn/) · [Upstream Telegram group](https://t.me/melox_official)
+[Releases](https://github.com/RichardLiuda/MeloX-Overtone/releases) · [GPLv3](LICENSE) · [Upstream website](https://melox.luoxe.cn/) · [Upstream Telegram group](https://t.me/melox_official)
 
 <p align="center">
   A third-party NetEase Cloud Music player built with native SwiftUI for iPhone, iPad, Mac, and Apple Watch
@@ -29,7 +29,7 @@ Delete downloaded copies within 24 hours.
 
 Overtone uses a Mac-native sidebar, multi-column content area, and persistent bottom player. Its wider layout keeps browsing, lyrics, and the play queue close at hand. The immersive player combines artwork, word-synced lyrics, playback controls, and volume, and can switch between lyrics and queue sidebars. Synced lyrics can also remain visible beside the Home page.
 
-The desktop app also provides an autoplay queue, playlist details designed for horizontal space, and direct access to messages, Music Cloud Drive, downloads, and settings. Download Overtone builds from [this fork’s releases](https://github.com/AritxOnly/MeloX-Overtone/releases).
+The desktop app also provides an autoplay queue, playlist details designed for horizontal space, and direct access to messages, Music Cloud Drive, downloads, and settings. Download Overtone builds from [this fork’s releases](https://github.com/RichardLiuda/MeloX-Overtone/releases).
 
 <p align="center">
   <img src="https://melox.luoxe.cn/mac/home.png" alt="MeloX Desktop Home" width="48%">
@@ -317,7 +317,7 @@ MeloX uses a fixed 32-second window and an FP16 Core ML ML Program. MeloX perfor
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/AritxOnly/MeloX-Overtone.git
+   git clone https://github.com/RichardLiuda/MeloX-Overtone.git
    cd MeloX-Overtone
    ```
 
