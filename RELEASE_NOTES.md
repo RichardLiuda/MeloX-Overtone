@@ -20,40 +20,28 @@
 
 ### 简体中文
 
+- 增加了菜单栏歌词，可在歌词设置的「扩展」页开启。当前一句显示在菜单栏，跟随演唱逐字扫光，也能显示罗马音，并支持自定义字号、宽度、对齐方式，以及在暂停时只显示图标
+- 菜单栏歌词会显示在每块显示器的菜单栏上，并避开刘海摄像头区域；关闭「显示器具有单独的空间」时只显示在有菜单栏的显示器上。菜单栏的「逐字动效」开关可以单独关闭扫光，同一句内拖动进度后也会继续绘制
+- 增加了「按日语读音对齐」选项，按系统词典的读音把罗马音对齐到每个词，例如「魂」整体对齐到 tamashii。修复了带末尾空格的逐字歌词在此模式下丢失逐字高亮的问题
+- 修复了「恢复默认设置」没有一并重置「按日语读音对齐」的问题
+- 设置页改为分组表单，每项设置下方补上了说明文字
+- 修复了菜单栏在歌词页关闭「显示发音（罗马音）」后仍显示罗马音的问题
+- 修复了全屏播放页中收藏与更多按钮的圆形背景小于图标的问题
+- 修复了歌曲刚开始播放时，当前歌词停在顶部而不在播放页焦点位置的问题
+- 新出现的一句歌词会逐词依次滑入
 - 本版本由 RichardLiuda 维护的衍生分支发布，更新检查与「关于」页指向新仓库
 - 同步上游 MeloX 与弦外的全部桌面端改动，并跟随桌面端独立版本号
-- 增加了音乐库侧栏的「本地音乐」，可批量导入音频离线播放，也可扫描文件夹及其子目录，在原位置播放歌曲。再次扫描可更新曲库
-- 增加了本地歌词，可读取音频内嵌歌词或手动指定歌词文件，扫描的歌曲还会自动匹配同目录的同名歌词。LRC 随播放逐行高亮，TTML 支持逐词同步，TXT 可滚动阅读
-- 增加了自定义歌词源，支持通过 HTTPS 地址模板获取 LRC、TTML 或 JSON 歌词，并在歌词设置中切换来源
-- 增加了音乐源插件，可在通用设置中导入、配置和启用 .meisource 插件，可选择默认源。歌曲搜索无结果或请求失败时会自动换源，播放失败时仅尝试能核对为同一录音的来源
-- 增加了歌单手动排序，可拖动调整音乐库中的歌单或自建歌单中的歌曲顺序，保存后同步到网易云音乐
-- 增加了 overtone:// 跳转链接，可直接打开歌曲、歌单、专辑或歌手详情，例如 overtone://song/186016
-- 增加了收藏歌曲搜索，支持按歌名、歌手或专辑查找，并播放全部匹配歌曲（感谢 @BAOXIAOPAI）
-- 增加了歌单内每首歌曲的封面（感谢 @hellomyonly55）
-- 增加了悬浮歌词的位置锁定、鼠标穿透和播放控制，重新打开时会恢复窗口位置和大小（感谢 @hellomyonly55）
-- 修复了快速拖动播放进度条时反复缓冲、播放卡顿的问题
-- 修复了搜索页顶部搜索框与听歌识曲按钮的背景连在一起的问题
-- 修复了从歌单内点播歌曲时只将已加载歌曲加入队列的问题（感谢 @hellomyonly55）
-- 修复了进入歌单详情页后底部播放条被遮挡的问题（感谢 @hellomyonly55）
-- 修复了 AutoMix 切歌后歌名、封面和歌词仍停留在上一首的问题（感谢 @hellomyonly55）
-- 修复了播放设置窗口较窄时说明文字横向溢出的问题（感谢 @hellomyonly55）
 
 ### English
 
-- This build is published from RichardLiuda’s fork, and update checks and the About page now point to the new repository
+- Added menu bar lyrics, enabled on the Extensions page of Lyrics settings. The current line follows the karaoke sweep, can show its romanization, and supports its own font size, width, and alignment, as well as collapsing to an icon while paused
+- Menu bar lyrics appear on every display's menu bar and stay clear of the camera notch. With "Displays have separate Spaces" off they show only on the display that has a menu bar. The menu bar's own word-by-word switch can turn the sweep off, and seeking within a line keeps the line drawing
+- Added "Align by reading", which places romanization under each Japanese word using the system dictionary's reading, so 魂 aligns as a whole to tamashii. Fixed timed lyrics with a trailing space losing their word highlighting in this mode
+- Fixed "Restore Defaults" not resetting Align by reading
+- Settings pages now use grouped forms with an explanation under each option
+- Fixed the menu bar still showing romanization after the lyrics page turned pronunciation off
+- Fixed the favorite and more buttons drawing their circular background smaller than the glyph in the full-screen player
+- Fixed the current lyric resting at the top of the viewport instead of the playback focus position when a song starts
+- A newly shown lyric now enters word by word
+- This build is published from RichardLiuda's fork, and update checks and the About page now point to the new repository
 - Synced every desktop change from MeloX and Overtone, with the desktop app keeping its own version number
-- Added Local Music to the library sidebar. Import audio files for offline playback or scan a folder and its subfolders to play tracks in place. Rescan to update the library
-- Added local lyrics. Scanned tracks can use a matching lyrics file, and any local track can use embedded lyrics or a file you choose. LRC highlights by line, TTML supports word timing, and plain-text lyrics can be scrolled
-- Added custom lyrics sources that fetch LRC, TTML, or JSON lyrics using HTTPS URL templates. Switch sources in Lyrics settings
-- Added music source plugins. Import, configure, and enable .meisource files in General settings, and choose a default. Song searches try another enabled source on an error or empty result. Playback can recover through a source with a verified recording match
-- Added manual ordering for library playlists and tracks in playlists you created. Drag to reorder, then save to sync with NetEase Cloud Music
-- Added overtone:// links to open songs, playlists, albums, and artists directly, such as overtone://song/186016
-- Added search across Liked Songs by title, artist, or album, with an option to play all matches (thanks to @BAOXIAOPAI)
-- Added artwork for individual tracks in playlists (thanks to @hellomyonly55)
-- Added position locking, click-through, and playback controls to Floating Lyrics. Reopening the window restores its position and size (thanks to @hellomyonly55)
-- Fixed repeated buffering and playback stutter when scrubbing quickly
-- Fixed the search field and music recognition button sharing a stretched toolbar background on the Search page
-- Fixed playlist playback queuing only the tracks already loaded (thanks to @hellomyonly55)
-- Fixed the bottom playback bar being obscured on playlist detail pages (thanks to @hellomyonly55)
-- Fixed the title, artwork, and lyrics staying on the previous track after an AutoMix transition (thanks to @hellomyonly55)
-- Fixed text overflowing horizontally in narrow Playback settings windows (thanks to @hellomyonly55)
