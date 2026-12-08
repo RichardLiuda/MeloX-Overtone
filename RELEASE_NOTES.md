@@ -26,6 +26,8 @@
 - 修复了「恢复默认设置」没有一并重置「按日语读音对齐」的问题
 - 设置页改为分组表单，每项设置下方补上了说明文字
 - 修复了菜单栏在歌词页关闭「显示发音（罗马音）」后仍显示罗马音的问题
+- 修复了外接显示器上应用失焦时，菜单栏歌词水平位置跳动的问题。现在会记住每块屏幕在活动时显示的位置
+- 修复了对唱和和声歌词让菜单栏歌词上下偏移、超出菜单栏的问题。菜单栏现在只显示主唱那一句
 - 修复了全屏播放页中收藏与更多按钮的圆形背景小于图标的问题
 - 修复了歌曲刚开始播放时，当前歌词停在顶部而不在播放页焦点位置的问题
 - 新出现的一句歌词会逐词依次滑入
@@ -40,6 +42,8 @@
 - Fixed "Restore Defaults" not resetting Align by reading
 - Settings pages now use grouped forms with an explanation under each option
 - Fixed the menu bar still showing romanization after the lyrics page turned pronunciation off
+- Fixed the menu bar lyric shifting horizontally on an external display when another app took focus. Each display now keeps the position it showed while it was active
+- Fixed duet and background-vocal lines pushing the menu bar lyric off centre and out of the bar. The menu bar now shows the lead vocal alone
 - Fixed the favorite and more buttons drawing their circular background smaller than the glyph in the full-screen player
 - Fixed the current lyric resting at the top of the viewport instead of the playback focus position when a song starts
 - A newly shown lyric now enters word by word
